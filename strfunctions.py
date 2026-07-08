@@ -1,0 +1,8 @@
+animal=input("enter your animal:")
+print(animal[1])
+print(animal.upper())
+print(animal.lower())
+print(animal.capitalize())
+print(animal.count('e'))
+print(animal.find('h'))
+print(len(animal))
